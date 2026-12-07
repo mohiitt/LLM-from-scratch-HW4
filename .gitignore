@@ -28,3 +28,8 @@ handoff/
 **/CLAIM
 **/.training.lock
 **/.pipeline.lock
+
+# Compressed weight blobs (keep local)
+*.int8.zlib
+*.int8.lzma
+model.int8.*
