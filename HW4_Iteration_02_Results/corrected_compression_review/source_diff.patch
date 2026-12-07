@@ -1,0 +1,59 @@
+diff --git a/DeepDataMiningLearning/llm/nanolm/config.py b/DeepDataMiningLearning/llm/nanolm/config.py
+index a677983..707c005 100644
+--- a/DeepDataMiningLearning/llm/nanolm/config.py
++++ b/DeepDataMiningLearning/llm/nanolm/config.py
+@@ -91,6 +91,7 @@ class ModelConfig:
+     bigram_dim: int = 128
+     value_residual: bool = False         # mix layer-0 values into every later layer
+     attn_gate: bool = False              # per-head sigmoid gate on the attention output
++    residual_center: bool = False       # HW4_ORIGINAL_RESIDUAL_CENTER_V1: center token residual before blocks
+ 
+ 
+ # ---------------------------------------------------------------------------- train
+diff --git a/DeepDataMiningLearning/llm/nanolm/models/gpt.py b/DeepDataMiningLearning/llm/nanolm/models/gpt.py
+index ffb2f5e..9a6bc06 100644
+--- a/DeepDataMiningLearning/llm/nanolm/models/gpt.py
++++ b/DeepDataMiningLearning/llm/nanolm/models/gpt.py
+@@ -340,6 +340,9 @@ class GPT(nn.Module):
+         if self.smear is not None:
+             x = self.smear(x)
+         x = self.drop(x)
++        # HW4_ORIGINAL_RESIDUAL_CENTER_V1: causal, per-token, parameter-free projection.
++        if self.cfg.residual_center:
++            x = x - x.mean(dim=-1, keepdim=True)
+         x0, v0 = x, None
+         enc_out: dict[int, torch.Tensor] = {}
+         visited: set[int] = set()
+diff --git a/DeepDataMiningLearning/llm/nanolm/tests/test_nanolm.py b/DeepDataMiningLearning/llm/nanolm/tests/test_nanolm.py
+index 091b614..69a11c4 100644
+--- a/DeepDataMiningLearning/llm/nanolm/tests/test_nanolm.py
++++ b/DeepDataMiningLearning/llm/nanolm/tests/test_nanolm.py
+@@ -33,6 +33,7 @@ GOLF_FEATURES = {
+     "parallel": dict(parallel_from=1),
+     "attn_gate": dict(attn_gate=True),
+     "recurrence": dict(recur_layers=[1, 2], recur_times=2),
++    "residual_center": dict(residual_center=True),  # HW4_ORIGINAL_RESIDUAL_CENTER_V1
+     "learned_pos_layernorm": dict(pos="learned", norm="layernorm", mlp="gelu", bias=True),
+     "swiglu": dict(mlp="swiglu"),
+ }
+@@ -232,3 +233,20 @@ def test_dpo_starts_at_zero_margin_with_lora():
+     assert abs(margin.item()) < 1e-6              # LoRA B starts at 0: policy == reference
+     assert abs(loss.item() - math.log(2)) < 1e-5  # -log sigmoid(0)
+     assert acc.item() == 0.5                      # ties count as half
++
++
++def test_hw4_residual_center_changes_outputs_without_future_leakage():
++    """HW4_ORIGINAL_RESIDUAL_CENTER_V1: new key must matter but cannot read future tokens."""
++    torch.manual_seed(19)
++    plain = build_model(small_cfg()).eval()
++    centered = build_model(small_cfg(residual_center=True)).eval()
++    centered.load_state_dict(plain.state_dict())
++    x = torch.randint(0, 97, (2, 24))
++    future = x.clone()
++    future[:, 15:] = torch.randint(0, 97, (2, 9))
++    with torch.no_grad():
++        y_plain = plain(x)
++        y_center = centered(x)
++        y_future = centered(future)
++    assert torch.allclose(y_center[:, :15], y_future[:, :15], atol=1e-5)
++    assert not torch.allclose(y_center, y_plain, atol=1e-6), "new config key had no effect"

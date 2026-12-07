@@ -1,0 +1,38 @@
+[
+  {
+    "arm": "leaky_relu2",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_leaky_relu2/leaky_relu2_s1337",
+    "seed": 1337,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11287,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1959.64,
+    "val_bpb": 1.710584946763915
+  },
+  {
+    "arm": "leaky_relu2",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_leaky_relu2/leaky_relu2_s42",
+    "seed": 42,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11293,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1958.52,
+    "val_bpb": 1.7120931429999655
+  },
+  {
+    "arm": "leaky_relu2",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_leaky_relu2/leaky_relu2_s7",
+    "seed": 7,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11296,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1958.06,
+    "val_bpb": 1.7175203322620147
+  }
+]

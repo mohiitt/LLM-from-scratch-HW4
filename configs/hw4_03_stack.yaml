@@ -1,0 +1,24 @@
+name: hw4_03_stack
+base: /Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/configs/laptop/L5_golf_mini.yaml
+out_dir: /Users/mohit/LLM-from-scratch-HW4/outputs
+seeds:
+- 1337
+- 42
+- 7
+common:
+  train.max_time_sec: 1800
+  train.max_steps: 2500
+  train.save_checkpoint: true
+  train.compile: false
+  eval.final_eval_tokens: 2097152
+  eval.sliding_stride: 0
+  export.quant_bits: 8
+  export.compressor: lzma
+  export.budget_mb: 6.5
+  device: mps
+  precision: fp32
+runs:
+- name: stack
+  overrides:
+    model.residual_center: true
+    model.mlp: leaky_relu2

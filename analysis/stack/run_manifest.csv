@@ -1,0 +1,16 @@
+name,seed,run_dir,val_bpb,quant_val_bpb,tokens_seen,train_time_sec,params,artifact_bytes,fits_budget,source_stage
+baseline,1337,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_01_baseline/baseline_s1337,2.0121594143023915,2.012181032451473,7372800,1877.82,6601764,6093754,True,baseline
+baseline,42,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_01_baseline/baseline_s42,1.8604325300272924,1.8604263563155925,10649600,1810.41,6601764,6089822,True,baseline
+baseline,7,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_01_baseline/baseline_s7,1.9008236703166435,1.9009684916336864,12288000,1880.95,6601764,6098966,True,baseline
+leaky_relu2,1337,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/leaky_relu2_s1337,1.8000252657371367,1.800059027717835,13107200,1855.63,6601764,6109994,True,ablation
+leaky_relu2,42,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/leaky_relu2_s42,1.7168052371980307,1.7168804895650012,21299200,1820.72,6601764,6110134,True,ablation
+leaky_relu2,7,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/leaky_relu2_s7,1.716572175653869,1.7166547554552316,22118400,1818.22,6601764,6110246,True,ablation
+depth_recur,1337,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/depth_recur_s1337,1.7375040870030876,1.7375869514120745,18841600,1824.09,6601764,6099918,True,ablation
+depth_recur,42,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/depth_recur_s42,1.7385235010505784,1.738595572041626,18841600,1871.38,6601764,6097658,True,ablation
+depth_recur,7,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/depth_recur_s7,1.7591314285149873,1.7592007844167101,18841600,1841.73,6601764,6100234,True,ablation
+residual_center,1337,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/residual_center_s1337,1.7227985367316536,1.7228387552087217,22118400,1854.39,6601764,6105082,True,ablation
+residual_center,42,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/residual_center_s42,1.7200301356388832,1.7201103691766244,22118400,1851.08,6601764,6101158,True,ablation
+residual_center,7,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/residual_center_s7,1.7240676156974717,1.7241313277089965,22118400,1849.14,6601764,6097622,True,ablation
+stack,1337,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_03_stack/stack_s1337,1.7121432360715627,1.7122189817609474,22118400,1852.13,6601764,6115142,True,stack
+stack,42,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_03_stack/stack_s42,1.7134693172710715,1.7135467806572662,22118400,1851.8,6601764,6112994,True,stack
+stack,7,/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_03_stack/stack_s7,1.7158457729613683,1.7159264750498022,22118400,1822.27,6601764,6115050,True,stack

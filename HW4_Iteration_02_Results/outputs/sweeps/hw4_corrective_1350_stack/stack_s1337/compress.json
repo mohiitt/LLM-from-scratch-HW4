@@ -1,0 +1,69 @@
+{
+ "run_dir": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_stack/stack_s1337",
+ "eval_seq_len": 512,
+ "eval_tokens": 2097152,
+ "stride": [
+  {
+   "stride": 0,
+   "bpb": 1.7119133231710535,
+   "loss": 2.8538256156979016,
+   "sec": 44.64800508400367
+  },
+  {
+   "stride": 128,
+   "bpb": 1.6667995565224718,
+   "loss": 2.7786192246150536,
+   "sec": 168.37999966699863
+  }
+ ],
+ "quant": [
+  {
+   "bits": 8,
+   "compressor": "zlib",
+   "bytes": 6085550,
+   "bits_per_param": 7.374453252191384,
+   "bpb": 1.711973842232591,
+   "gap": 6.0519061537478436e-05
+  },
+  {
+   "bits": 8,
+   "compressor": "lzma",
+   "bytes": 6094508,
+   "bits_per_param": 7.385308532689142,
+   "bpb": 1.711973842232591,
+   "gap": 6.0519061537478436e-05
+  },
+  {
+   "bits": 6,
+   "compressor": "zlib",
+   "bytes": 4615752,
+   "bits_per_param": 5.593355957589517,
+   "bpb": 1.713036395847455,
+   "gap": 0.0011230726764015486
+  },
+  {
+   "bits": 6,
+   "compressor": "lzma",
+   "bytes": 4474984,
+   "bits_per_param": 5.422773670794654,
+   "bpb": 1.713036395847455,
+   "gap": 0.0011230726764015486
+  },
+  {
+   "bits": 4,
+   "compressor": "zlib",
+   "bytes": 3227351,
+   "bits_per_param": 3.910895330399572,
+   "bpb": 1.736368634028735,
+   "gap": 0.02445531085768149
+  },
+  {
+   "bits": 4,
+   "compressor": "lzma",
+   "bytes": 3007660,
+   "bits_per_param": 3.6446743627915206,
+   "bpb": 1.736368634028735,
+   "gap": 0.02445531085768149
+  }
+ ]
+}

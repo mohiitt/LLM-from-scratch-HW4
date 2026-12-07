@@ -1,0 +1,7 @@
+CMD: ['/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/.venv/bin/python', '-m', 'pytest', 'nanolm/tests/test_nanolm.py', '-q']
+AT: 2026-12-06T06:56:02-08:00
+
+.................................                                        [100%]
+33 passed in 3.60s
+
+RETURN_CODE: 0

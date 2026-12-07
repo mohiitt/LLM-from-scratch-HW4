@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.pytest_cache/
+
+# Training artifacts
+*.pt
+*.pth
+*.safetensors
+*.bin
+checkpoints/
+data/
+datasets/
+
+# Runtime files
+*.pid
+*.nohup
+*.log
+logs/
+
+# Archives and intermediate handoffs
+*.zip
+handoff/
+
+# Local locks / claims
+**/CLAIM
+**/.training.lock
+**/.pipeline.lock

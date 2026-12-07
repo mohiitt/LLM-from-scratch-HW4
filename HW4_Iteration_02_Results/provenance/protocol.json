@@ -1,0 +1,17 @@
+{
+  "device": "mps",
+  "first_val_tokens": 2097152,
+  "max_l5_tokens": 40960000,
+  "precision": "fp32",
+  "seeds": [
+    1337,
+    42,
+    7
+  ],
+  "steps": 1350,
+  "time_sec": 5400,
+  "tokens_per_step": 16384,
+  "train_sampler": "sequential",
+  "training_schedule": "wsd (original L5 recipe)",
+  "warning": "Old 1800s arms cannot serve as equal-schedule comparators."
+}

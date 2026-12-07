@@ -1,0 +1,38 @@
+[
+  {
+    "arm": "baseline",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_baseline/baseline_s1337",
+    "seed": 1337,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 10533,
+    "tokens_seen": 22118400,
+    "train_time_sec": 2099.99,
+    "val_bpb": 1.7168844390967044
+  },
+  {
+    "arm": "baseline",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_baseline/baseline_s42",
+    "seed": 42,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11294,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1958.48,
+    "val_bpb": 1.7177393455849153
+  },
+  {
+    "arm": "baseline",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_baseline/baseline_s7",
+    "seed": 7,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11277,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1961.32,
+    "val_bpb": 1.732496149189843
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-12-06T06:56:02-08:00",
+  "files": {
+    "nanolm/compress.py": {
+      "bytes": 3509,
+      "sha256": "95fcf7eca0d8677463ac9b017d105765f5b7f50ce4fbbecceb150a7b7a850d8a"
+    },
+    "nanolm/config.py": {
+      "bytes": 14555,
+      "sha256": "51e610867f798002f473ee80511db28b285f9ca85b09e63da5a6bcdc5861d90c"
+    },
+    "nanolm/configs/laptop/L5_golf_mini.yaml": {
+      "bytes": 788,
+      "sha256": "771d38a725be386f719e9207f32266fc288af4e35f26c128d1d7dcc80c2e1d9f"
+    },
+    "nanolm/evaluate.py": {
+      "bytes": 5937,
+      "sha256": "ff7e6bd93f23c4ac9c375aa17b07dbfca2e642fac380ceabea4c368b1b3ae510"
+    },
+    "nanolm/models/gpt.py": {
+      "bytes": 17490,
+      "sha256": "066111623942ff41e0d6bc5a672e8e220618b61fa54238db73b6ce87ba6b2b28"
+    },
+    "nanolm/optim.py": {
+      "bytes": 8317,
+      "sha256": "e98f36aec76876c10e452c648aafcd5078c0ec6910576865ed843d642672899d"
+    },
+    "nanolm/quant.py": {
+      "bytes": 4248,
+      "sha256": "7fb4b1c73b06b6cce10fc1eb38e1f7d8b41f1eeb26e1335b91f35433be89213a"
+    },
+    "nanolm/sweep.py": {
+      "bytes": 8466,
+      "sha256": "f8f948296be38c71a3410c791b29b48f6653af65ff8242f2ebc183ed35a89e35"
+    },
+    "nanolm/tests/test_nanolm.py": {
+      "bytes": 11033,
+      "sha256": "81e5da46a5f19f97513a9a270f839c02a49297b33565e0c3365431fe6c9dca6f"
+    },
+    "nanolm/train.py": {
+      "bytes": 15780,
+      "sha256": "b4c81be8ae3607cc27ecf24b257e9b7c4c784ce4e8c4346381b11763240608d0"
+    }
+  },
+  "git": {
+    "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+    "dirty": "M DeepDataMiningLearning/llm/nanolm/config.py\n M DeepDataMiningLearning/llm/nanolm/models/gpt.py\n M DeepDataMiningLearning/llm/nanolm/tests/test_nanolm.py\n?? DeepDataMiningLearning/llm/nanolm/config.py.hw4_original.bak\n?? DeepDataMiningLearning/llm/nanolm/configs/sweeps/hw1_char_models_full.yaml\n?? DeepDataMiningLearning/llm/nanolm/models/gpt.py.hw4_original.bak\n?? DeepDataMiningLearning/llm/nanolm/tests/test_nanolm.py.hw4_original.bak"
+  },
+  "nanolm_dir": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "project": "/Users/mohit/LLM-from-scratch-HW4",
+  "protocol": "1350_step_5400_sec_mps_fp32",
+  "python": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/.venv/bin/python"
+}

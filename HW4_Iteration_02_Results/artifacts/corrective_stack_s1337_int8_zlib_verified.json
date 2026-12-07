@@ -1,0 +1,38 @@
+{
+  "source": "corrective",
+  "seed": 1337,
+  "saved_run": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_stack/stack_s1337",
+  "artifact_path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/artifacts/corrective_stack_s1337_int8_zlib.bin",
+  "model_bytes": 6085550,
+  "code_bytes": 21738,
+  "total_artifact_bytes": 6107288,
+  "limit_bytes": 6500000,
+  "fits_limit": true,
+  "sha256": "d6da5bdf9ad3282d20529da4fb064322835a0b9c452e079d8a2e73222c196e62",
+  "code_sources": [
+    {
+      "path": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/models/gpt.py",
+      "bytes": 17490,
+      "sha256": "066111623942ff41e0d6bc5a672e8e220618b61fa54238db73b6ce87ba6b2b28"
+    },
+    {
+      "path": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/quant.py",
+      "bytes": 4248,
+      "sha256": "7fb4b1c73b06b6cce10fc1eb38e1f7d8b41f1eeb26e1335b91f35433be89213a"
+    }
+  ],
+  "checkpoint_sha256": "8f2cfaeaa83e6e781ee9bb6743129717e9f51adf3cd58b56ca0bf16433ad8c58",
+  "bits": 8,
+  "compressor": "zlib",
+  "eval_tokens_requested": 2097152,
+  "context_len": 512,
+  "batch_size": 8,
+  "no_sliding_bpb": 1.711973842232591,
+  "no_sliding_scored_tokens": 2097152,
+  "sliding_stride": 128,
+  "sliding_bpb": 1.666861365928257,
+  "sliding_scored_tokens": 2097152,
+  "roundtrip_decode_verified": true,
+  "run_seconds": 215.9,
+  "caveat": "This computes bpb after decoding on-disk quantized bytes; it does not score the compressed bitstream directly."
+}

@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "bytes": 200001024,
+      "relative_path": "data/golf/fineweb10B_sp1024/fineweb_train_000000.bin",
+      "role": "train",
+      "sha256": "afadf92015bbb3d5f2f51173132a191a2e4567ff33a67cc0ea4b00aed5c9bbcf"
+    },
+    {
+      "bytes": 124044716,
+      "relative_path": "data/golf/fineweb10B_sp1024/fineweb_val_000000.bin",
+      "role": "validation",
+      "sha256": "4860ad80c0516a150b6917ee9ed17be5d27a0726a0b44ba9fe28c323b527c86f"
+    },
+    {
+      "bytes": 254483,
+      "relative_path": "data/golf/tokenizers/fineweb_1024_bpe.model",
+      "role": "tokenizer",
+      "sha256": "4f5e8adb109c66b4886963bc75a7befd73bda36d27fd7102df8e9e66503b0e2a"
+    }
+  ],
+  "first_validation_tokens_scored": 2097152,
+  "hashed_at": "2026-12-06T13:14:55.600094-08:00",
+  "train_tokens_in_shards": 100000512,
+  "validation_tokens_in_shards": 62022358
+}

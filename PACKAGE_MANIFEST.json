@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-05",
+  "files": {
+    "README.md": "a1e08a22b1612bbabe45d3565f107f418f898621d6ed469f4ad18dbddc8992af",
+    "configs/hw4_01_baseline.yaml": "b239dcafa23ed0794438db11addfe891c7bb9e5890546d84f8339e31510debf7",
+    "configs/hw4_02_ablation.yaml": "c9599ff244d1ce667f5e302a1ba0f6605a24ecd466f03cdba4457312e5c04fd6",
+    "docs/AGENT_OPERATING_INSTRUCTIONS.md": "b32b2c0910d1faaa5f5b0b3bc997b94f068011bc30bbd8b6caf8cbdd9647b47c",
+    "docs/PACKAGE_VALIDATION.md": "1c4011e8f4c44dab8cc18223009071a521b426dcdc29e8007f90f44283f20be6",
+    "docs/RESEARCH_DESIGN.md": "546ef4c15f8acb1e0b13fe4a1470a98cdbb2a6e88086ad3d5ee43b1fa1c5f91b",
+    "docs/REVIEWER_VERIFICATION_CHECKLIST.md": "dbad361a9264832715f31413595334174c44ef2b9226c30098da971d990acc8b",
+    "report/HW4_Working_Report.md": "a0c050762ed252251c03b5346c3c7259f337478d961d343fec5a92d7e5d53088",
+    "requirements-analysis.txt": "0c90d05de790052dffe666cdcffcf05858d6b768dd673b2e5e3296584730ddf4",
+    "scripts/check_progress.py": "117a5e56ad85b722f5fae875e52324f0d5e87d31ebb644dbafe53385505cffd5",
+    "scripts/create_reviewer_zip.py": "42301d305bf33d58cd95f684a6fdf41ba47e00624dcc7393fa8d16a4a99f3e60",
+    "scripts/hw4.py": "e115eeb96e8b6e4aa47fe06f5ec470daf0c4d95d27b9303d17c78f586b263abb",
+    "scripts/install_original_feature.py": "d3d0688917393f734fa49b19edba9740d6ee151580c1bef16c855c148a0fbafe",
+    "scripts/task1_baseline.py": "32227eaa703b312e93a9014cce6dd0a5e75c8735a06f664c54e6cf5734606d9a",
+    "scripts/task2_ablation.py": "679e1323e90c06618ba4cbe75a0ef1b56aab2cdc539cd53131db5ec0c310b4df",
+    "scripts/task3_leave_one_out.py": "b34c8bceab749a7958843918b9b2155a415af1c93e96733c92ed9cda1722d846",
+    "scripts/task3_stack.py": "a9749e61b087f57021ee7ca7b74aadfb2fc244aae8e151a77757d023d51844a3",
+    "scripts/task4_compression.py": "c5e217f2b607bf0b9593529096aa43b691689746bd3b426ec4899948dc2f1242",
+    "tests/test_hw4_kit.py": "f113a27b9d1223b0284000ea441d0c38642883be69cce5cb5583b6699ef5972d"
+  },
+  "tested": "4 offline unit tests PASS; no live training run"
+}

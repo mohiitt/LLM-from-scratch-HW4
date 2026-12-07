@@ -1,0 +1,38 @@
+[
+  {
+    "arm": "stack",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_stack/stack_s1337",
+    "seed": 1337,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11248,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1966.35,
+    "val_bpb": 1.7119133231710535
+  },
+  {
+    "arm": "stack",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_stack/stack_s42",
+    "seed": 42,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11245,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1966.89,
+    "val_bpb": 1.7147179794463034
+  },
+  {
+    "arm": "stack",
+    "compatible": true,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_stack/stack_s7",
+    "seed": 7,
+    "state": "complete_1350",
+    "steps": 1350,
+    "tok_per_sec": 11256,
+    "tokens_seen": 22118400,
+    "train_time_sec": 1964.97,
+    "val_bpb": 1.7154086999899876
+  }
+]

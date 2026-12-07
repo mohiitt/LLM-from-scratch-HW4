@@ -1,0 +1,26 @@
+name: hw4_corrective_1350_depth_recur
+base: /Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/configs/laptop/L5_golf_mini.yaml
+out_dir: /Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs
+seeds:
+- 1337
+- 42
+- 7
+common:
+  train.max_steps: 1350
+  train.max_time_sec: 5400
+  train.compile: false
+  train.save_checkpoint: true
+  eval.final_eval_tokens: 2097152
+  eval.sliding_stride: 0
+  device: mps
+  precision: fp32
+  export.quant_bits: 8
+  export.compressor: zlib
+  export.budget_mb: 6.5
+runs:
+- name: depth_recur
+  overrides:
+    model.recur_layers:
+    - 2
+    - 3
+    model.recur_start_frac: 0.35

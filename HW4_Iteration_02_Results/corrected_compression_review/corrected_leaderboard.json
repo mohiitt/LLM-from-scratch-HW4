@@ -1,0 +1,19 @@
+{
+  "bits": 8,
+  "cohort": "hw4_corrective_1350",
+  "compressor": "zlib",
+  "configuration": "HW4_Reviewer_Corrections/sweeps/stack.yaml",
+  "n_seeds": 3,
+  "no_sliding_mean_bpb": 1.7140709059417674,
+  "no_sliding_sd_bpb": 0.001846271586336152,
+  "notes": "Do not combine with original 30-minute cohort. All three seeds 1350 steps.",
+  "quantized_sliding_128_mean_bpb": 1.6694769225134942,
+  "quantized_sliding_128_sd_bpb": 0.0023085500415666723,
+  "seeds": [
+    1337,
+    42,
+    7
+  ],
+  "worst_seed_artifact_MB_decimal": 6.107372,
+  "worst_seed_artifact_bytes": 6107372
+}

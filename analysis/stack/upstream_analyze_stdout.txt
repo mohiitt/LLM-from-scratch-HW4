@@ -1,0 +1,15 @@
+
+metric = val_bpb  (lower is better)
+
+                 n_seeds  val_bpb_mean  val_bpb_std  params_M  train_min  artifact_MB  delta_vs_baseline  paired_p
+name                                                                                                              
+stack                  3        1.7138       0.0019    6.6018    30.7011       6.1144            -0.2107    0.0445
+residual_center        3        1.7223       0.0021    6.6018    30.8589       6.1013            -0.2022    0.0458
+leaky_relu2            3        1.7445       0.0481    6.6018    30.5254       6.1101            -0.1800    0.0120
+depth_recur            3        1.7451       0.0122    6.6018    30.7622       6.0993            -0.1794    0.0646
+baseline               3        1.9245       0.0786    6.6018    30.9399       6.0942             0.0000       NaN
+
+seed noise floor: median within-experiment std = 0.0122 bpb (differences below ~2x this are not trustworthy without more seeds)
+
+wrote /Users/mohit/LLM-from-scratch-HW4/analysis/stack/summary.csv, summary.md, curves.png, bars.png
+

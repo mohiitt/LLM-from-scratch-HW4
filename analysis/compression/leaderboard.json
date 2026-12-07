@@ -1,0 +1,11 @@
+{
+  "val_bpb_mean": 1.7138974124893387,
+  "val_bpb_sd": 0.001878452456937003,
+  "n_seeds": 3,
+  "artifact_size_max_MB": 6.106743,
+  "bits": 8,
+  "compressor": "zlib",
+  "config_file": "/Users/mohit/LLM-from-scratch-HW4/configs/hw4_03_stack.yaml",
+  "eval_protocol": "2,097,152 validation tokens; no sliding; quantized round trip",
+  "note": "artifact bytes includes source code; worst seed size reported"
+}

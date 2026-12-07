@@ -1,0 +1,20 @@
+{
+ "name": "residual_center",
+ "seed": 1337,
+ "date": "2026-12-06T06:56:04",
+ "git": {
+  "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "branch": "main",
+  "dirty": true
+ },
+ "host": "MOHITs-MacBook-Air-3.local",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "python": "3.14.4",
+ "torch": "2.15.0",
+ "device": "mps (precision=fp32, compile=no)",
+ "world_size": 1,
+ "command": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/train.py --config /Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/configs/laptop/L5_golf_mini.yaml train.max_steps=1350 train.max_time_sec=5400 train.compile=false train.save_checkpoint=true eval.final_eval_tokens=2097152 eval.sliding_stride=0 device=\"mps\" precision=\"fp32\" export.quant_bits=8 export.compressor=\"zlib\" export.budget_mb=6.5 model.residual_center=true name=residual_center seed=1337 run_dir=/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_residual_center/residual_center_s1337 tags=[\"hw4_corrective_1350_residual_center\"]",
+ "tags": [
+  "hw4_corrective_1350_residual_center"
+ ]
+}

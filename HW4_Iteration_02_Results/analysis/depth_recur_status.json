@@ -1,0 +1,23 @@
+[
+  {
+    "arm": "depth_recur",
+    "compatible": false,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_depth_recur/depth_recur_s1337",
+    "seed": 1337,
+    "state": "not_started"
+  },
+  {
+    "arm": "depth_recur",
+    "compatible": false,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_depth_recur/depth_recur_s42",
+    "seed": 42,
+    "state": "not_started"
+  },
+  {
+    "arm": "depth_recur",
+    "compatible": false,
+    "path": "/Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/outputs/sweeps/hw4_corrective_1350_depth_recur/depth_recur_s7",
+    "seed": 7,
+    "state": "not_started"
+  }
+]

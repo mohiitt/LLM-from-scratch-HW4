@@ -1,0 +1,20 @@
+{
+ "name": "leaky_relu2",
+ "seed": 7,
+ "date": "2026-12-05T15:56:30",
+ "git": {
+  "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "branch": "main",
+  "dirty": true
+ },
+ "host": "MOHITs-MacBook-Air-3.local",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "python": "3.14.4",
+ "torch": "2.15.0",
+ "device": "mps (precision=fp32, compile=no)",
+ "world_size": 1,
+ "command": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/train.py --config /Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/configs/laptop/L5_golf_mini.yaml train.max_time_sec=1800 train.max_steps=2500 train.save_checkpoint=true train.compile=false eval.final_eval_tokens=2097152 eval.sliding_stride=0 export.quant_bits=8 export.compressor=\"lzma\" export.budget_mb=6.5 device=\"mps\" precision=\"fp32\" model.mlp=\"leaky_relu2\" name=leaky_relu2 seed=7 run_dir=/Users/mohit/LLM-from-scratch-HW4/outputs/sweeps/hw4_02_ablation/leaky_relu2_s7 tags=[\"hw4_02_ablation\"]",
+ "tags": [
+  "hw4_02_ablation"
+ ]
+}
