@@ -1,0 +1,13 @@
+HW4 Task4 + optional L5 pipeline complete
+finished_at: 2026-12-06 16:18:11
+task4_exit: 0
+report_exit: 0
+package_exit: 0
+full_l5_exit: 0
+evidence_zip: /Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/corrected_compression_review/HW4_Corrected_Task4_Reviewer_Evidence.zip
+evidence_exists: yes
+
+=== task4 status ===
+seed 1337: checkpoint=True grid=True verified_binary=True
+seed 42: checkpoint=True grid=True verified_binary=True
+seed 7: checkpoint=True grid=True verified_binary=True

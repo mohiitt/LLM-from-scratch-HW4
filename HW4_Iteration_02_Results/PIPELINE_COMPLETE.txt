@@ -1,0 +1,19 @@
+HW4 auto pipeline complete
+finished_at: 2026-12-06 10:28:32
+essential_exit: 0
+full_exit: 0
+verify_exit: 0
+
+=== status ===
+baseline           s1337=complete_1350 / s42=complete_1350 / s7=complete_1350
+leaky_relu2        s1337=complete_1350 / s42=complete_1350 / s7=complete_1350
+residual_center    s1337=complete_1350 / s42=complete_1350 / s7=complete_1350
+stack              s1337=complete_1350 / s42=complete_1350 / s7=complete_1350
+depth_recur        s1337=not_started / s42=not_started / s7=not_started
+Results: /Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections
+Analyses: /Users/mohit/LLM-from-scratch-HW4/HW4_Reviewer_Corrections/analysis/matched_comparison.md
+
+Logs:
+  /Users/mohit/LLM-from-scratch-HW4/hw4_corrective_overnight.log
+  /Users/mohit/LLM-from-scratch-HW4/hw4_corrective_full.log
+  /Users/mohit/LLM-from-scratch-HW4/hw4_auto_pipeline.log
